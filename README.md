@@ -58,7 +58,7 @@ README.md
 
 ### Home Page
 
-![Home]("C:\Users\LENOVO\OneDrive\사진\Screenshots\Screenshot 2026-06-07 080017.png")
+![Home](C:\Users\LENOVO\OneDrive\사진\Screenshots\Screenshot 2026-06-07 080017.png)
 
 ### Product Page
 
